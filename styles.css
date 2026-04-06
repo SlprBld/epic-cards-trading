@@ -1,0 +1,95 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body and grid layout */
+body {
+    font-family: 'Verdana', sans-serif;
+    line-height: 1.6;
+    display: grid;
+    grid-template-areas:
+        "header header"
+        "main aside"
+        "footer footer";
+    grid-template-columns: 3fr 1fr;
+    grid-gap: 20px;
+    padding: 20px;
+    background-color: #f0f0f0;
+}
+
+/* Header styling */
+header {
+    grid-area: header;
+    background-color: #1e1e2f; /* Dark theme for trading card vibe */
+    color: #ffd700; /* Gold text */
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+header nav ul li a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main content styling */
+main {
+    grid-area: main;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Section styling */
+section {
+    margin-bottom: 20px;
+}
+
+section h2 {
+    color: #1e1e2f;
+    margin-bottom: 10px;
+}
+
+/* Article styling */
+article {
+    background-color: #f9f9f9;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border-left: 4px solid #ffd700;
+}
+
+/* Aside styling */
+aside {
+    grid-area: aside;
+    background-color: #e0e0e0;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Footer styling */
+footer {
+    grid-area: footer;
+    background-color: #1e1e2f;
+    color: #ffd700;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Links hover effect */
+a:hover {
+    text-decoration: underline;
+}
